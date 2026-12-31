@@ -47,6 +47,10 @@ aws-invoice-management-platform/
 └── README.md
 ```
 
+## Backend source code and Lambda layers
+
+The AWS Lambda function source files and Lambda layer code/packages are intentionally not included in this public repository for security and project-protection reasons. The repository documents the architecture and application workflow, but does not contain the deployed backend implementation or layer dependencies.
+
 ## Configuration and security
 
 `frontend/app.js` contains `clientSecret: "app_secret"` as a redacted placeholder. This is not a valid secret and must not be replaced with a real client secret in browser code. The current token exchange logic uses HTTP Basic authentication with that value, so this redacted file is for source-code publication/reference and will not authenticate as-is. For a working public browser application, configure the Cognito app client as a public client and implement Authorization Code Flow with PKCE, removing the client-secret Basic authentication.
