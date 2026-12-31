@@ -1,0 +1,12 @@
+## Architecture Diagram
+
+![AWS Invoice Management Architecture](architecture.png)
+
+1. Employee uploads a PDF through the web application.
+2. The frontend requests a pre-signed URL from API Gateway and Lambda.
+3. The PDF is uploaded to the invoice S3 bucket.
+4. S3 invokes the event-handler Lambda, which sends a message to SQS.
+5. SQS invokes the PDF-processing Lambda.
+6. The processing Lambda extracts PDF text and writes invoice data to RDS MySQL.
+7. A Manager uses the dashboard to approve or reject the invoice.
+8. The approval Lambda updates the invoice and records the action in approval history.
