@@ -71,4 +71,4 @@ HTML, CSS, JavaScript, Python, MySQL, `pypdf`, Amazon Web Services, Git and GitH
 
 ## Author
 
-Vasim Bagwan — Cloud Infrastructure Specialist
+Prasad Patil
