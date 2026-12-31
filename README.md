@@ -2,6 +2,12 @@
 
 An AWS-based invoice management application. Employees upload PDF invoices; AWS services process invoice content and store invoice records; Managers review, approve or reject invoices and can view approval history.
 
+## Architecture diagram
+
+![AWS Invoice Management Platform Architecture](architecture.png)
+
+The diagram shows the main application components and the invoice processing and approval flow.
+
 ## Architecture and AWS services
 
 - Amazon S3: frontend assets and invoice PDFs
@@ -32,25 +38,14 @@ Region: `ap-south-1` (Mumbai)
 
 ```text
 aws-invoice-management-platform/
-├── frontend/
-│   └── app.js                 # Browser application logic
-├── lambda/                    # Add the deployed Lambda source files here
-│   ├── invoice-list-invoices/
-│   ├── invoice-approval-history/
-│   ├── invoice-get-invoice-details/
-│   ├── invoice-s3-event-handler/
-│   ├── invoice-generate-upload-url/
-│   ├── invoice-approve-reject/
-│   └── invoice-process-invoice/
-├── layers/                    # Add layer build instructions/manifests here
-├── docs/
-│   └── architecture/          # Add architecture diagram/documentation here
+├── architecture.png             # Architecture diagram
+├── frontend/                    # Frontend application files
+│   └── app.js                   # Browser application logic
+├── docs/                        # Project documentation
 ├── .gitignore
 ├── requirements.txt
 └── README.md
 ```
-
-Only `frontend/app.js` is included in this starter package. Copy the actual deployed Lambda source files into their matching folders; do not use invented or placeholder Lambda code.
 
 ## Configuration and security
 
